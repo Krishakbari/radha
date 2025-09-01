@@ -1,5 +1,5 @@
 import React from "react";
-import { Briefcase, Heart, Users, BookOpen } from "lucide-react";
+import { Briefcase, Heart, Users, BookOpen, Star } from "lucide-react";
 import { FaInstagram, FaFacebookF, FaWhatsapp, FaLinkedinIn } from "react-icons/fa";
 import logo from "../assets/rl.png";
 
@@ -39,8 +39,8 @@ const Home = () => {
             </header>
 
             {/* Tagline */}
-            <section className="text-center mt-4 sm:mt-6 px-3 sm:px-4 relative z-10">
-                <h2 className="text-xl sm:text-2xl md:text-4xl font-extrabold tracking-wide text-gray-900">
+            <section className="text-center mt-1 sm:mt-3 px-3 sm:px-4 relative z-10">
+                <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-wide text-gray-900">
                     Fresh Ideas, Fresh Ingredients, Unforgettable Events.
                 </h2>
                 <p className="mt-4 text-base sm:text-lg md:text-xl text-blue-700 font-medium">
@@ -50,6 +50,24 @@ const Home = () => {
                     From intimate gatherings to grand celebrations, we deliver catering services that blend
                     flavor, creativity, and unforgettable presentation.
                 </p>
+            </section>
+
+            {/* Reviews Button */}
+            <section className="text-center mt-2 sm:mt-5 px-3 sm:px-4 relative z-10">
+                <a
+                    href="https://www.google.com/search?sca_esv=adfd38bc1a36b954&sxsrf=AE3TifMAzPhCw_CI7X3UYK-vFTBL82ygew:1756721474965&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-E2jcIffpgkaVFtHktShFzU4k34sABc2QrYzcozLhtQu-ksOR1b5u5TMLknnrCnM_EXR1NoFMrFH0NeZZllO4DXsTu1FK&q=Radha+Caterers+Reviews&sa=X&ved=2ahUKEwjg9u-7qbePAxX9RmwGHaLcBuEQ0bkNegQIJhAE&biw=1536&bih=776&dpr=1.25"
+                    className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 
+           bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-700 hover:to-blue-600
+           text-white font-semibold text-sm sm:text-base rounded-full 
+           shadow-lg hover:shadow-xl transform hover:scale-105 
+           transition-all duration-300 ease-in-out
+           border border-blue-400/30"
+                >
+                    <Star className="w-5 h-5" />
+                    Our Reviews
+                    <Star className="w-5 h-5" />
+                </a>
+
             </section>
 
             {/* Services */}
@@ -70,7 +88,6 @@ const Home = () => {
                 </div>
             </main>
 
-            {/* Social links */}
             {/* Social links */}
             <footer className="py-6 sm:py-10 relative z-10 text-center">
                 <div className="flex justify-center gap-5 sm:gap-8 mb-6">
@@ -97,7 +114,7 @@ const Home = () => {
 
                 {/* Closing note */}
                 <p className="text-blue-700 text-sm sm:text-base font-medium ">
-                    Please visit us – we’ll be very happy to serve you!✨
+                    Please visit us – we'll be very happy to serve you!✨
                 </p>
             </footer>
 
